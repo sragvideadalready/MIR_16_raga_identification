@@ -1,0 +1,17 @@
+class_name,precision,recall,f1,support
+Bhairavi,0.0,0.0,0.0,7
+Bilahari,0.0,0.0,0.0,8
+Dhanyāsi,0.0,0.0,0.0,1
+Harikāmbhōji,0.0,0.0,0.0,0
+Kalyāṇi,0.0,0.0,0.0,2
+Karaharapriya,0.2,0.5,0.2857142857142857,8
+Kāmavardani,0.0,0.0,0.0,6
+Kāṁbhōji,0.375,0.2727272727272727,0.3157894736842105,11
+Māyāmāḷavagauḷa,0.13793103448275862,0.5714285714285714,0.2222222222222222,7
+Mōhanaṁ,0.0,0.0,0.0,4
+Nāṭakurinji,0.0,0.0,0.0,4
+Rītigauḷa,0.0,0.0,0.0,13
+Tōḍi,0.0,0.0,0.0,1
+Ānandabhairavi,0.0,0.0,0.0,2
+Śankarābharaṇaṁ,0.0,0.0,0.0,9
+Ṣanmukhapriya,0.0,0.0,0.0,2

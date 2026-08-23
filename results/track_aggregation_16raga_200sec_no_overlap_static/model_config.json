@@ -1,0 +1,7 @@
+{
+  "mode": "static",
+  "in_channels": 13,
+  "phrase_dim": null,
+  "n_classes": 16,
+  "dropout": 0.3
+}

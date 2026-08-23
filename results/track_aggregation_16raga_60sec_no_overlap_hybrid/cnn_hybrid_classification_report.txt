@@ -1,0 +1,22 @@
+                 precision    recall  f1-score   support
+
+       Bhairavi       0.73      0.66      0.69        87
+       Bilahari       0.27      0.38      0.32        16
+       Dhanyāsi       0.00      0.00      0.00        60
+   Harikāmbhōji       0.61      0.69      0.65        36
+        Kalyāṇi       0.46      0.79      0.58        33
+  Karaharapriya       0.00      0.00      0.00        21
+    Kāmavardani       1.00      0.44      0.61        16
+       Kāṁbhōji       0.00      0.00      0.00        44
+Māyāmāḷavagauḷa       0.00      0.00      0.00        25
+        Mōhanaṁ       0.00      0.00      0.00        26
+    Nāṭakurinji       1.00      0.71      0.83        28
+      Rītigauḷa       0.35      1.00      0.52        23
+           Tōḍi       0.35      0.66      0.45        59
+ Ānandabhairavi       0.03      0.25      0.05         4
+Śankarābharaṇaṁ       1.00      0.58      0.74        55
+  Ṣanmukhapriya       0.06      0.06      0.06        35
+
+       accuracy                           0.42       568
+      macro avg       0.37      0.39      0.34       568
+   weighted avg       0.41      0.42      0.39       568

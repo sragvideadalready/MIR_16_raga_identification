@@ -1,0 +1,7 @@
+{
+  "mode": "hybrid",
+  "in_channels": 30,
+  "phrase_dim": 321,
+  "n_classes": 16,
+  "dropout": 0.3
+}

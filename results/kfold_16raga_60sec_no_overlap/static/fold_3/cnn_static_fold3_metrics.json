@@ -1,0 +1,67 @@
+{
+  "accuracy": 0.175,
+  "precision_weighted": 0.1897190309560633,
+  "recall_weighted": 0.175,
+  "f1_weighted": 0.16690174955701462,
+  "precision_macro": 0.14226307502557156,
+  "recall_macro": 0.1792073018129678,
+  "f1_macro": 0.14318806005428297,
+  "top_confusion_pairs": [
+    [
+      "K\u0101\u1e41bh\u014dji",
+      "R\u012btigau\u1e37a",
+      43
+    ],
+    [
+      "Bilahari",
+      "\u015aankar\u0101bhara\u1e47a\u1e41",
+      29
+    ],
+    [
+      "Bilahari",
+      "R\u012btigau\u1e37a",
+      28
+    ],
+    [
+      "Dhany\u0101si",
+      "T\u014d\u1e0di",
+      27
+    ],
+    [
+      "K\u0101\u1e41bh\u014dji",
+      "K\u0101mavardani",
+      21
+    ],
+    [
+      "T\u014d\u1e0di",
+      "M\u0101y\u0101m\u0101\u1e37avagau\u1e37a",
+      18
+    ],
+    [
+      "\u015aankar\u0101bhara\u1e47a\u1e41",
+      "N\u0101\u1e6dakurinji",
+      18
+    ],
+    [
+      "M\u014dhana\u1e41",
+      "R\u012btigau\u1e37a",
+      17
+    ],
+    [
+      "M\u014dhana\u1e41",
+      "K\u0101\u1e41bh\u014dji",
+      15
+    ],
+    [
+      "Harik\u0101mbh\u014dji",
+      "T\u014d\u1e0di",
+      14
+    ]
+  ],
+  "target_pair_analysis": {
+    "Sankarabharanam<->Mohanam": "NOT_IN_DATASET",
+    "Kambhoji<->Kharaharapriya": "NOT_IN_DATASET",
+    "Kalyani<->Hamsadhwani": "NOT_IN_DATASET"
+  },
+  "evaluation_level": "segment"
+}

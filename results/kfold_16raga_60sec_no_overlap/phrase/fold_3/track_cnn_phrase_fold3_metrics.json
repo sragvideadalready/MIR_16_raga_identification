@@ -1,0 +1,68 @@
+{
+  "accuracy": 0.32432432432432434,
+  "precision_weighted": 0.3617117117117117,
+  "recall_weighted": 0.32432432432432434,
+  "f1_weighted": 0.31209781209781207,
+  "precision_macro": 0.33229166666666665,
+  "recall_macro": 0.3125,
+  "f1_macro": 0.29345238095238096,
+  "top_confusion_pairs": [
+    [
+      "Bhairavi",
+      "Harik\u0101mbh\u014dji",
+      1
+    ],
+    [
+      "Bhairavi",
+      "R\u012btigau\u1e37a",
+      1
+    ],
+    [
+      "Bilahari",
+      "Karaharapriya",
+      1
+    ],
+    [
+      "Bilahari",
+      "\u015aankar\u0101bhara\u1e47a\u1e41",
+      1
+    ],
+    [
+      "Harik\u0101mbh\u014dji",
+      "N\u0101\u1e6dakurinji",
+      1
+    ],
+    [
+      "Harik\u0101mbh\u014dji",
+      "\u015aankar\u0101bhara\u1e47a\u1e41",
+      1
+    ],
+    [
+      "Kaly\u0101\u1e47i",
+      "Bilahari",
+      1
+    ],
+    [
+      "Kaly\u0101\u1e47i",
+      "\u0100nandabhairavi",
+      1
+    ],
+    [
+      "Karaharapriya",
+      "Harik\u0101mbh\u014dji",
+      1
+    ],
+    [
+      "Karaharapriya",
+      "\u1e62anmukhapriya",
+      1
+    ]
+  ],
+  "target_pair_analysis": {
+    "Sankarabharanam<->Mohanam": "NOT_IN_DATASET",
+    "Kambhoji<->Kharaharapriya": "NOT_IN_DATASET",
+    "Kalyani<->Hamsadhwani": "NOT_IN_DATASET"
+  },
+  "evaluation_level": "track",
+  "aggregation_method": "mean_probs"
+}

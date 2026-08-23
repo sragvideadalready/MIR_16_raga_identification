@@ -1,0 +1,7 @@
+{
+  "mode": "phrase",
+  "in_channels": null,
+  "phrase_dim": 321,
+  "n_classes": 16,
+  "dropout": 0.3
+}
